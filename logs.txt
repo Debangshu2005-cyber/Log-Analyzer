@@ -1,0 +1,8 @@
+2026-03-05 10:21:11 INFO User login successful IP:192.168.1.10
+2026-03-05 10:25:32 ERROR Failed login attempt IP:192.168.1.20
+2026-03-05 10:26:10 ERROR Failed login attempt IP:192.168.1.20
+2026-03-05 10:27:12 ERROR Failed login attempt IP:192.168.1.20
+2026-03-05 10:30:45 WARNING Disk space low
+2026-03-05 10:40:11 INFO File uploaded
+2026-03-05 10:50:02 ERROR Database connection failed
+2026-03-05 11:10:55 INFO User logout
